@@ -6,6 +6,7 @@ ouis = ["24e124"]
 devices = [
     "milesight-am102-l.toml",
     "milesight-am102.toml",
+    "milesight-am308-915m.toml",
     "milesight-em300-cl.toml",
     "milesight-em300-di.toml",
     "milesight-em300-mcs.toml",
@@ -16,6 +17,8 @@ devices = [
     "milesight-em320-th.toml",
     "milesight-em400-tld.toml",
     "milesight-em500-pt100.toml",
+    "milesight-ws303.toml",
+    "milesight-wt101.toml",
 ]
 
 [vendor.metadata]
